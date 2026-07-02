@@ -1,0 +1,14 @@
+# Server
+PORT=4000
+CORS_ORIGIN=http://localhost:5173
+
+# Postgres
+DATABASE_URL=postgresql://store_rating_platform:store_rating_platform@localhost:5432/store_rating_platform?schema=public
+
+# JWT
+JWT_ACCESS_SECRET=replace_with_a_long_random_access_secret
+JWT_REFRESH_SECRET=replace_with_a_long_random_refresh_secret
+
+# TTLs (optional)
+ACCESS_TOKEN_TTL=15m
+REFRESH_TOKEN_TTL=30d
